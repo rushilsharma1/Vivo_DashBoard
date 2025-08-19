@@ -1,0 +1,601 @@
+StoreID,CityID,CityName,StoreName,StoreType,OpeningDate,StoreSize,RentPerSqFt,StaffCount
+S0001,C230,City_230,Urban Threads City_230 Mall,Mall,2022-04-08,3145,43,17
+S0002,C135,City_135,Urban Threads City_135 Airport,Airport,2022-12-21,1917,47,13
+S0003,C346,City_346,Urban Threads City_346 Airport,Airport,2025-02-02,3194,116,12
+S0004,C367,City_367,Urban Threads City_367 Standalone,Standalone,2023-03-17,3413,239,19
+S0005,C305,City_305,Urban Threads City_305 Airport,Airport,2021-01-04,3286,234,13
+S0006,C043,City_043,Urban Threads City_043 High Street,High Street,2023-12-30,3100,242,10
+S0007,C450,City_450,Urban Threads City_450 Mall,Mall,2023-09-18,2672,57,7
+S0008,C430,City_430,Urban Threads City_430 Airport,Airport,2020-08-30,1537,195,4
+S0009,C032,City_032,Urban Threads City_032 Mall,Mall,2022-01-07,853,204,15
+S0010,C053,City_053,Urban Threads City_053 Airport,Airport,2021-05-20,1160,142,21
+S0011,C015,City_015,Urban Threads City_015 High Street,High Street,2022-07-09,1982,55,24
+S0012,C407,City_407,Urban Threads City_407 Standalone,Standalone,2021-01-25,547,247,12
+S0013,C225,City_225,Urban Threads City_225 Standalone,Standalone,2020-11-10,548,149,18
+S0014,C125,City_125,Urban Threads City_125 Standalone,Standalone,2024-10-12,757,138,26
+S0015,C333,City_333,Urban Threads City_333 High Street,High Street,2022-03-09,1065,244,17
+S0016,C408,City_408,Urban Threads City_408 Airport,Airport,2021-06-06,3638,181,6
+S0017,C202,City_202,Urban Threads City_202 Standalone,Standalone,2021-06-28,3742,51,31
+S0018,C250,City_250,Urban Threads City_250 Mall,Mall,2021-10-19,2504,234,4
+S0019,C436,City_436,Urban Threads City_436 High Street,High Street,2021-09-12,2096,224,39
+S0020,C426,City_426,Urban Threads City_426 High Street,High Street,2024-12-24,3595,111,32
+S0021,C473,City_473,Urban Threads City_473 Standalone,Standalone,2021-02-19,3852,86,20
+S0022,C430,City_430,Urban Threads City_430 Standalone,Standalone,2021-12-09,1625,209,14
+S0023,C422,City_422,Urban Threads City_422 Standalone,Standalone,2024-03-18,3625,45,33
+S0024,C496,City_496,Urban Threads City_496 Mall,Mall,2021-07-19,1339,161,10
+S0025,C330,City_330,Urban Threads City_330 Mall,Mall,2021-12-19,3690,118,37
+S0026,C283,City_283,Urban Threads City_283 Standalone,Standalone,2023-02-04,1287,87,39
+S0027,C013,City_013,Urban Threads City_013 Mall,Mall,2021-12-07,1051,246,18
+S0028,C180,City_180,Urban Threads City_180 Airport,Airport,2021-06-18,3817,80,5
+S0029,C119,City_119,Urban Threads City_119 High Street,High Street,2024-05-14,1425,73,25
+S0030,C025,City_025,Urban Threads City_025 High Street,High Street,2024-02-17,3043,247,8
+S0031,C008,City_008,Urban Threads City_008 Standalone,Standalone,2025-03-25,642,95,34
+S0032,C481,City_481,Urban Threads City_481 Mall,Mall,2022-02-10,1699,47,13
+S0033,C092,City_092,Urban Threads City_092 Standalone,Standalone,2024-07-27,3865,97,32
+S0034,C273,City_273,Urban Threads City_273 Airport,Airport,2022-10-26,1372,179,10
+S0035,C283,City_283,Urban Threads City_283 Mall,Mall,2022-10-23,3353,134,28
+S0036,C162,City_162,Urban Threads City_162 Mall,Mall,2021-01-12,3769,51,20
+S0037,C299,City_299,Urban Threads City_299 Mall,Mall,2023-03-20,3585,86,18
+S0038,C430,City_430,Urban Threads City_430 High Street,High Street,2022-04-06,1139,70,36
+S0039,C398,City_398,Urban Threads City_398 High Street,High Street,2021-01-26,2180,191,22
+S0040,C265,City_265,Urban Threads City_265 Standalone,Standalone,2025-01-29,992,186,25
+S0041,C109,City_109,Urban Threads City_109 Airport,Airport,2024-12-17,1374,113,24
+S0042,C486,City_486,Urban Threads City_486 High Street,High Street,2024-10-11,2918,70,40
+S0043,C046,City_046,Urban Threads City_046 Standalone,Standalone,2023-01-04,3527,92,31
+S0044,C240,City_240,Urban Threads City_240 Mall,Mall,2025-01-04,2313,73,13
+S0045,C246,City_246,Urban Threads City_246 Airport,Airport,2022-10-26,3804,57,33
+S0046,C379,City_379,Urban Threads City_379 Mall,Mall,2022-12-29,742,96,11
+S0047,C236,City_236,Urban Threads City_236 Airport,Airport,2025-03-10,2798,224,20
+S0048,C388,City_388,Urban Threads City_388 Mall,Mall,2024-03-02,2570,83,13
+S0049,C433,City_433,Urban Threads City_433 Airport,Airport,2024-10-10,2809,223,37
+S0050,C207,City_207,Urban Threads City_207 Airport,Airport,2024-05-03,1046,97,24
+S0051,C343,City_343,Urban Threads City_343 High Street,High Street,2023-03-16,2588,239,23
+S0052,C268,City_268,Urban Threads City_268 High Street,High Street,2025-05-30,1219,64,17
+S0053,C069,City_069,Urban Threads City_069 High Street,High Street,2024-08-30,832,59,7
+S0054,C407,City_407,Urban Threads City_407 Airport,Airport,2022-01-01,1179,168,10
+S0055,C473,City_473,Urban Threads City_473 Airport,Airport,2024-04-18,3023,166,16
+S0056,C104,City_104,Urban Threads City_104 Airport,Airport,2021-06-25,3410,55,7
+S0057,C108,City_108,Urban Threads City_108 Mall,Mall,2025-02-01,2019,131,35
+S0058,C307,City_307,Urban Threads City_307 High Street,High Street,2024-08-15,3521,240,15
+S0059,C029,City_029,Urban Threads City_029 Airport,Airport,2025-03-19,2733,120,16
+S0060,C480,City_480,Urban Threads City_480 High Street,High Street,2023-01-07,2156,128,27
+S0061,C083,City_083,Urban Threads City_083 Mall,Mall,2024-12-16,2621,168,36
+S0062,C277,City_277,Urban Threads City_277 High Street,High Street,2023-05-24,1717,246,23
+S0063,C198,City_198,Urban Threads City_198 High Street,High Street,2023-04-17,1898,54,17
+S0064,C498,City_498,Urban Threads City_498 Standalone,Standalone,2020-10-29,3113,116,23
+S0065,C275,City_275,Urban Threads City_275 Standalone,Standalone,2021-01-26,3172,180,34
+S0066,C189,City_189,Urban Threads City_189 Mall,Mall,2021-09-01,637,49,40
+S0067,C344,City_344,Urban Threads City_344 Mall,Mall,2020-10-30,3160,67,28
+S0068,C185,City_185,Urban Threads City_185 Standalone,Standalone,2025-01-16,2873,75,37
+S0069,C203,City_203,Urban Threads City_203 Mall,Mall,2024-09-11,1865,128,7
+S0070,C146,City_146,Urban Threads City_146 Standalone,Standalone,2024-04-20,2425,231,18
+S0071,C413,City_413,Urban Threads City_413 Standalone,Standalone,2023-01-20,532,212,33
+S0072,C401,City_401,Urban Threads City_401 Airport,Airport,2022-09-26,1369,56,13
+S0073,C269,City_269,Urban Threads City_269 Airport,Airport,2024-12-11,3046,185,13
+S0074,C066,City_066,Urban Threads City_066 Standalone,Standalone,2023-07-16,872,175,30
+S0075,C356,City_356,Urban Threads City_356 Standalone,Standalone,2023-02-28,1000,195,21
+S0076,C409,City_409,Urban Threads City_409 Airport,Airport,2024-06-23,1121,161,31
+S0077,C045,City_045,Urban Threads City_045 Mall,Mall,2025-04-17,1748,147,28
+S0078,C283,City_283,Urban Threads City_283 Airport,Airport,2023-05-18,2949,121,33
+S0079,C276,City_276,Urban Threads City_276 Standalone,Standalone,2020-11-19,2148,82,37
+S0080,C315,City_315,Urban Threads City_315 High Street,High Street,2020-10-30,3108,90,5
+S0081,C031,City_031,Urban Threads City_031 Mall,Mall,2025-03-01,1808,91,7
+S0082,C194,City_194,Urban Threads City_194 Airport,Airport,2022-11-02,1969,145,27
+S0083,C189,City_189,Urban Threads City_189 Standalone,Standalone,2023-04-11,3568,174,38
+S0084,C070,City_070,Urban Threads City_070 Standalone,Standalone,2025-06-28,2972,100,13
+S0085,C006,City_006,Urban Threads City_006 High Street,High Street,2024-10-23,2837,154,39
+S0086,C139,City_139,Urban Threads City_139 Mall,Mall,2025-05-01,1120,117,38
+S0087,C362,City_362,Urban Threads City_362 Airport,Airport,2021-11-06,1775,62,4
+S0088,C015,City_015,Urban Threads City_015 High Street,High Street,2020-12-09,2768,168,27
+S0089,C069,City_069,Urban Threads City_069 Airport,Airport,2024-11-07,3750,178,30
+S0090,C076,City_076,Urban Threads City_076 Airport,Airport,2024-01-01,2600,200,37
+S0091,C337,City_337,Urban Threads City_337 Mall,Mall,2025-04-03,3066,133,16
+S0092,C255,City_255,Urban Threads City_255 Airport,Airport,2025-03-31,2590,215,27
+S0093,C027,City_027,Urban Threads City_027 Mall,Mall,2023-12-13,785,144,12
+S0094,C322,City_322,Urban Threads City_322 Mall,Mall,2021-02-23,2233,127,10
+S0095,C184,City_184,Urban Threads City_184 High Street,High Street,2021-02-26,2330,236,21
+S0096,C438,City_438,Urban Threads City_438 Airport,Airport,2025-06-05,1745,157,23
+S0097,C371,City_371,Urban Threads City_371 Airport,Airport,2022-03-21,3269,59,4
+S0098,C259,City_259,Urban Threads City_259 High Street,High Street,2021-10-12,3090,67,5
+S0099,C378,City_378,Urban Threads City_378 High Street,High Street,2023-06-25,853,118,29
+S0100,C125,City_125,Urban Threads City_125 High Street,High Street,2024-04-21,2129,64,11
+S0101,C067,City_067,Urban Threads City_067 Airport,Airport,2023-09-17,955,149,16
+S0102,C167,City_167,Urban Threads City_167 Airport,Airport,2021-11-29,3352,91,14
+S0103,C438,City_438,Urban Threads City_438 High Street,High Street,2024-08-24,2982,65,28
+S0104,C027,City_027,Urban Threads City_027 Mall,Mall,2021-03-03,2781,218,18
+S0105,C465,City_465,Urban Threads City_465 Mall,Mall,2021-03-07,3441,106,6
+S0106,C405,City_405,Urban Threads City_405 Mall,Mall,2024-10-21,3091,114,17
+S0107,C298,City_298,Urban Threads City_298 High Street,High Street,2023-10-18,2721,116,38
+S0108,C377,City_377,Urban Threads City_377 Standalone,Standalone,2025-06-26,3216,81,36
+S0109,C396,City_396,Urban Threads City_396 Standalone,Standalone,2020-08-14,1422,195,17
+S0110,C124,City_124,Urban Threads City_124 Standalone,Standalone,2023-03-09,653,159,38
+S0111,C295,City_295,Urban Threads City_295 Standalone,Standalone,2021-09-05,2782,56,5
+S0112,C470,City_470,Urban Threads City_470 Standalone,Standalone,2024-02-09,3877,139,5
+S0113,C288,City_288,Urban Threads City_288 Mall,Mall,2024-11-08,3216,112,31
+S0114,C197,City_197,Urban Threads City_197 Mall,Mall,2020-10-07,1254,212,28
+S0115,C178,City_178,Urban Threads City_178 High Street,High Street,2022-01-15,613,45,7
+S0116,C219,City_219,Urban Threads City_219 Airport,Airport,2024-11-04,1605,108,5
+S0117,C096,City_096,Urban Threads City_096 Airport,Airport,2025-05-28,3856,161,32
+S0118,C162,City_162,Urban Threads City_162 Airport,Airport,2021-02-03,2056,43,31
+S0119,C412,City_412,Urban Threads City_412 High Street,High Street,2021-07-18,870,148,22
+S0120,C153,City_153,Urban Threads City_153 High Street,High Street,2022-08-28,1804,123,19
+S0121,C374,City_374,Urban Threads City_374 Standalone,Standalone,2023-08-21,1731,242,13
+S0122,C102,City_102,Urban Threads City_102 Airport,Airport,2021-01-06,3368,124,12
+S0123,C069,City_069,Urban Threads City_069 Mall,Mall,2025-02-09,566,145,18
+S0124,C177,City_177,Urban Threads City_177 Mall,Mall,2022-06-15,3345,65,29
+S0125,C347,City_347,Urban Threads City_347 Mall,Mall,2023-03-18,1175,176,28
+S0126,C169,City_169,Urban Threads City_169 Mall,Mall,2022-11-19,967,222,18
+S0127,C379,City_379,Urban Threads City_379 Mall,Mall,2024-11-12,2045,43,18
+S0128,C308,City_308,Urban Threads City_308 High Street,High Street,2024-01-13,2144,205,20
+S0129,C048,City_048,Urban Threads City_048 Standalone,Standalone,2022-11-26,3429,179,18
+S0130,C364,City_364,Urban Threads City_364 Airport,Airport,2021-08-01,2225,144,28
+S0131,C058,City_058,Urban Threads City_058 Airport,Airport,2021-10-26,2958,199,32
+S0132,C157,City_157,Urban Threads City_157 Mall,Mall,2024-08-16,2091,84,5
+S0133,C291,City_291,Urban Threads City_291 Standalone,Standalone,2022-12-20,3759,65,20
+S0134,C351,City_351,Urban Threads City_351 Standalone,Standalone,2022-03-11,2884,46,6
+S0135,C466,City_466,Urban Threads City_466 High Street,High Street,2024-11-08,3092,96,10
+S0136,C036,City_036,Urban Threads City_036 Standalone,Standalone,2023-07-23,1278,103,35
+S0137,C027,City_027,Urban Threads City_027 Standalone,Standalone,2020-10-31,3721,63,35
+S0138,C406,City_406,Urban Threads City_406 High Street,High Street,2023-03-10,3662,184,10
+S0139,C320,City_320,Urban Threads City_320 Airport,Airport,2024-07-24,1520,85,6
+S0140,C193,City_193,Urban Threads City_193 High Street,High Street,2020-09-10,3231,206,16
+S0141,C204,City_204,Urban Threads City_204 Airport,Airport,2022-01-11,3816,145,40
+S0142,C048,City_048,Urban Threads City_048 Airport,Airport,2021-10-02,867,89,40
+S0143,C144,City_144,Urban Threads City_144 Airport,Airport,2022-06-05,1596,166,7
+S0144,C339,City_339,Urban Threads City_339 Standalone,Standalone,2022-07-14,2544,234,14
+S0145,C467,City_467,Urban Threads City_467 Standalone,Standalone,2022-11-27,1805,78,12
+S0146,C224,City_224,Urban Threads City_224 Mall,Mall,2022-10-26,1704,159,21
+S0147,C329,City_329,Urban Threads City_329 Standalone,Standalone,2022-12-08,2387,50,6
+S0148,C056,City_056,Urban Threads City_056 High Street,High Street,2022-06-19,775,90,21
+S0149,C318,City_318,Urban Threads City_318 High Street,High Street,2021-07-14,1972,144,22
+S0150,C214,City_214,Urban Threads City_214 High Street,High Street,2022-06-18,504,122,23
+S0151,C110,City_110,Urban Threads City_110 Standalone,Standalone,2021-06-15,3942,76,7
+S0152,C247,City_247,Urban Threads City_247 Standalone,Standalone,2023-03-12,1732,228,33
+S0153,C214,City_214,Urban Threads City_214 Standalone,Standalone,2022-09-21,903,85,21
+S0154,C319,City_319,Urban Threads City_319 High Street,High Street,2024-09-27,3747,56,27
+S0155,C003,City_003,Urban Threads City_003 Standalone,Standalone,2023-08-05,1229,87,6
+S0156,C087,City_087,Urban Threads City_087 Airport,Airport,2023-03-23,1795,62,17
+S0157,C055,City_055,Urban Threads City_055 High Street,High Street,2022-02-17,1321,134,22
+S0158,C265,City_265,Urban Threads City_265 High Street,High Street,2024-05-07,831,168,10
+S0159,C432,City_432,Urban Threads City_432 High Street,High Street,2024-07-11,2068,62,35
+S0160,C078,City_078,Urban Threads City_078 High Street,High Street,2021-07-19,3420,154,9
+S0161,C500,City_500,Urban Threads City_500 Airport,Airport,2021-04-20,1678,55,32
+S0162,C246,City_246,Urban Threads City_246 Mall,Mall,2022-05-25,2547,89,22
+S0163,C138,City_138,Urban Threads City_138 Standalone,Standalone,2024-01-28,3489,189,39
+S0164,C163,City_163,Urban Threads City_163 High Street,High Street,2022-11-11,1770,58,14
+S0165,C416,City_416,Urban Threads City_416 Airport,Airport,2024-05-13,2957,208,32
+S0166,C204,City_204,Urban Threads City_204 Standalone,Standalone,2024-08-22,1819,137,21
+S0167,C375,City_375,Urban Threads City_375 Standalone,Standalone,2024-07-19,2713,118,30
+S0168,C091,City_091,Urban Threads City_091 Mall,Mall,2022-11-27,1698,66,22
+S0169,C139,City_139,Urban Threads City_139 Standalone,Standalone,2025-02-05,1239,119,6
+S0170,C154,City_154,Urban Threads City_154 Standalone,Standalone,2023-03-27,3148,213,19
+S0171,C432,City_432,Urban Threads City_432 Standalone,Standalone,2021-03-05,2627,221,11
+S0172,C034,City_034,Urban Threads City_034 High Street,High Street,2022-07-30,1425,87,8
+S0173,C372,City_372,Urban Threads City_372 Mall,Mall,2021-06-13,3887,136,17
+S0174,C047,City_047,Urban Threads City_047 Airport,Airport,2024-07-29,973,49,31
+S0175,C125,City_125,Urban Threads City_125 High Street,High Street,2022-03-05,3891,84,25
+S0176,C301,City_301,Urban Threads City_301 Mall,Mall,2023-05-16,2390,65,29
+S0177,C237,City_237,Urban Threads City_237 Mall,Mall,2020-12-22,2212,114,33
+S0178,C068,City_068,Urban Threads City_068 Standalone,Standalone,2024-01-30,3569,164,16
+S0179,C071,City_071,Urban Threads City_071 Airport,Airport,2023-07-13,511,178,6
+S0180,C128,City_128,Urban Threads City_128 Mall,Mall,2023-10-10,564,44,38
+S0181,C468,City_468,Urban Threads City_468 High Street,High Street,2020-12-18,1431,114,40
+S0182,C469,City_469,Urban Threads City_469 Standalone,Standalone,2022-01-20,2873,156,6
+S0183,C192,City_192,Urban Threads City_192 Standalone,Standalone,2021-08-01,3838,167,31
+S0184,C369,City_369,Urban Threads City_369 Mall,Mall,2022-09-04,2338,223,22
+S0185,C291,City_291,Urban Threads City_291 High Street,High Street,2021-01-25,2914,153,8
+S0186,C273,City_273,Urban Threads City_273 Mall,Mall,2022-12-20,2509,124,7
+S0187,C147,City_147,Urban Threads City_147 High Street,High Street,2022-03-04,810,88,35
+S0188,C391,City_391,Urban Threads City_391 Mall,Mall,2025-04-26,1885,120,27
+S0189,C139,City_139,Urban Threads City_139 Airport,Airport,2022-06-06,3780,218,21
+S0190,C280,City_280,Urban Threads City_280 High Street,High Street,2021-06-19,3008,226,20
+S0191,C416,City_416,Urban Threads City_416 High Street,High Street,2023-05-20,2900,234,33
+S0192,C002,City_002,Urban Threads City_002 Mall,Mall,2024-06-06,1097,170,25
+S0193,C138,City_138,Urban Threads City_138 Airport,Airport,2021-05-21,790,192,28
+S0194,C343,City_343,Urban Threads City_343 Standalone,Standalone,2024-01-06,1465,250,15
+S0195,C173,City_173,Urban Threads City_173 Standalone,Standalone,2023-05-27,3540,174,15
+S0196,C417,City_417,Urban Threads City_417 Airport,Airport,2025-03-27,3568,248,27
+S0197,C439,City_439,Urban Threads City_439 Airport,Airport,2022-12-09,552,221,31
+S0198,C486,City_486,Urban Threads City_486 Mall,Mall,2025-06-06,2531,149,8
+S0199,C291,City_291,Urban Threads City_291 High Street,High Street,2025-05-20,1666,69,17
+S0200,C359,City_359,Urban Threads City_359 Airport,Airport,2025-04-22,705,61,17
+S0201,C306,City_306,Urban Threads City_306 Standalone,Standalone,2020-10-12,3221,59,37
+S0202,C258,City_258,Urban Threads City_258 Mall,Mall,2022-10-28,3249,184,23
+S0203,C076,City_076,Urban Threads City_076 High Street,High Street,2020-11-15,1880,156,37
+S0204,C215,City_215,Urban Threads City_215 Airport,Airport,2024-11-16,2771,238,19
+S0205,C477,City_477,Urban Threads City_477 Standalone,Standalone,2020-09-30,3242,213,40
+S0206,C022,City_022,Urban Threads City_022 Mall,Mall,2021-04-07,566,204,15
+S0207,C455,City_455,Urban Threads City_455 Airport,Airport,2024-04-26,1246,182,14
+S0208,C320,City_320,Urban Threads City_320 Mall,Mall,2023-07-21,518,186,21
+S0209,C170,City_170,Urban Threads City_170 High Street,High Street,2025-06-29,1114,114,5
+S0210,C357,City_357,Urban Threads City_357 Airport,Airport,2024-01-26,751,93,39
+S0211,C231,City_231,Urban Threads City_231 Mall,Mall,2023-01-03,1907,201,8
+S0212,C178,City_178,Urban Threads City_178 Mall,Mall,2020-11-18,3907,232,30
+S0213,C156,City_156,Urban Threads City_156 Mall,Mall,2021-01-05,3180,166,38
+S0214,C210,City_210,Urban Threads City_210 Standalone,Standalone,2021-09-21,769,69,16
+S0215,C477,City_477,Urban Threads City_477 Mall,Mall,2023-08-19,2715,114,16
+S0216,C237,City_237,Urban Threads City_237 High Street,High Street,2024-04-15,1353,114,10
+S0217,C191,City_191,Urban Threads City_191 Mall,Mall,2024-03-22,2703,214,16
+S0218,C227,City_227,Urban Threads City_227 Airport,Airport,2023-02-01,2840,235,10
+S0219,C216,City_216,Urban Threads City_216 Mall,Mall,2022-02-26,2569,88,38
+S0220,C490,City_490,Urban Threads City_490 Mall,Mall,2024-08-02,2294,225,37
+S0221,C348,City_348,Urban Threads City_348 Mall,Mall,2021-07-11,2043,101,32
+S0222,C371,City_371,Urban Threads City_371 Mall,Mall,2024-12-03,3441,167,32
+S0223,C372,City_372,Urban Threads City_372 High Street,High Street,2024-10-18,2054,130,26
+S0224,C132,City_132,Urban Threads City_132 Mall,Mall,2023-11-12,3524,126,20
+S0225,C244,City_244,Urban Threads City_244 Mall,Mall,2022-01-28,3595,232,39
+S0226,C420,City_420,Urban Threads City_420 Mall,Mall,2022-10-06,2528,71,34
+S0227,C217,City_217,Urban Threads City_217 Mall,Mall,2025-01-18,1846,111,26
+S0228,C192,City_192,Urban Threads City_192 Airport,Airport,2023-02-13,2535,93,15
+S0229,C338,City_338,Urban Threads City_338 Standalone,Standalone,2020-09-11,1190,153,10
+S0230,C409,City_409,Urban Threads City_409 High Street,High Street,2023-11-11,1474,232,14
+S0231,C161,City_161,Urban Threads City_161 High Street,High Street,2022-01-05,2348,95,30
+S0232,C234,City_234,Urban Threads City_234 Standalone,Standalone,2024-11-13,1555,95,20
+S0233,C462,City_462,Urban Threads City_462 Standalone,Standalone,2022-11-22,2739,80,7
+S0234,C072,City_072,Urban Threads City_072 Airport,Airport,2021-02-05,3631,80,23
+S0235,C193,City_193,Urban Threads City_193 Standalone,Standalone,2020-08-07,3759,110,30
+S0236,C061,City_061,Urban Threads City_061 High Street,High Street,2024-10-05,2396,230,31
+S0237,C047,City_047,Urban Threads City_047 High Street,High Street,2023-10-25,3118,183,27
+S0238,C240,City_240,Urban Threads City_240 Mall,Mall,2023-05-16,3558,165,40
+S0239,C417,City_417,Urban Threads City_417 Mall,Mall,2021-03-03,2705,107,6
+S0240,C427,City_427,Urban Threads City_427 Standalone,Standalone,2021-06-02,1264,155,13
+S0241,C484,City_484,Urban Threads City_484 Mall,Mall,2024-10-08,1897,235,11
+S0242,C349,City_349,Urban Threads City_349 High Street,High Street,2022-03-08,1571,77,34
+S0243,C296,City_296,Urban Threads City_296 High Street,High Street,2021-05-03,981,214,27
+S0244,C366,City_366,Urban Threads City_366 Airport,Airport,2022-07-15,3782,193,35
+S0245,C165,City_165,Urban Threads City_165 Standalone,Standalone,2024-12-31,679,41,27
+S0246,C496,City_496,Urban Threads City_496 High Street,High Street,2022-10-01,3559,153,33
+S0247,C013,City_013,Urban Threads City_013 Mall,Mall,2024-12-12,3327,136,19
+S0248,C060,City_060,Urban Threads City_060 Airport,Airport,2023-09-05,2273,169,5
+S0249,C196,City_196,Urban Threads City_196 Airport,Airport,2021-08-23,3412,224,35
+S0250,C037,City_037,Urban Threads City_037 Standalone,Standalone,2022-07-17,1792,223,33
+S0251,C024,City_024,Urban Threads City_024 Airport,Airport,2025-02-25,2766,121,23
+S0252,C128,City_128,Urban Threads City_128 Airport,Airport,2024-07-03,2661,76,10
+S0253,C440,City_440,Urban Threads City_440 Standalone,Standalone,2024-01-01,1952,228,24
+S0254,C459,City_459,Urban Threads City_459 Airport,Airport,2021-08-16,814,161,39
+S0255,C098,City_098,Urban Threads City_098 Standalone,Standalone,2025-05-21,2512,85,23
+S0256,C241,City_241,Urban Threads City_241 Airport,Airport,2023-04-30,911,194,32
+S0257,C285,City_285,Urban Threads City_285 Mall,Mall,2023-07-09,3301,51,16
+S0258,C048,City_048,Urban Threads City_048 Airport,Airport,2023-04-08,2217,242,28
+S0259,C047,City_047,Urban Threads City_047 Mall,Mall,2022-06-22,3859,171,12
+S0260,C359,City_359,Urban Threads City_359 Mall,Mall,2021-03-17,1086,232,14
+S0261,C292,City_292,Urban Threads City_292 Airport,Airport,2022-11-24,2454,154,35
+S0262,C253,City_253,Urban Threads City_253 Airport,Airport,2022-11-18,2714,207,10
+S0263,C043,City_043,Urban Threads City_043 Mall,Mall,2023-11-12,2795,176,19
+S0264,C065,City_065,Urban Threads City_065 High Street,High Street,2024-04-17,1843,152,28
+S0265,C171,City_171,Urban Threads City_171 Standalone,Standalone,2022-06-27,1674,207,33
+S0266,C052,City_052,Urban Threads City_052 Mall,Mall,2021-08-05,3374,233,27
+S0267,C198,City_198,Urban Threads City_198 Airport,Airport,2025-01-17,656,119,29
+S0268,C307,City_307,Urban Threads City_307 Airport,Airport,2023-02-21,691,99,40
+S0269,C018,City_018,Urban Threads City_018 Standalone,Standalone,2020-08-14,740,137,40
+S0270,C363,City_363,Urban Threads City_363 Standalone,Standalone,2022-06-17,2204,199,20
+S0271,C290,City_290,Urban Threads City_290 High Street,High Street,2021-04-19,3862,206,22
+S0272,C097,City_097,Urban Threads City_097 High Street,High Street,2024-08-08,2765,45,12
+S0273,C213,City_213,Urban Threads City_213 Standalone,Standalone,2025-02-26,3450,90,12
+S0274,C490,City_490,Urban Threads City_490 Mall,Mall,2023-04-05,1623,198,12
+S0275,C078,City_078,Urban Threads City_078 Standalone,Standalone,2024-03-08,936,79,28
+S0276,C282,City_282,Urban Threads City_282 Airport,Airport,2021-07-07,1513,60,13
+S0277,C071,City_071,Urban Threads City_071 Standalone,Standalone,2022-08-07,2805,105,9
+S0278,C281,City_281,Urban Threads City_281 Mall,Mall,2022-02-26,2208,190,21
+S0279,C077,City_077,Urban Threads City_077 Airport,Airport,2021-12-22,812,55,13
+S0280,C226,City_226,Urban Threads City_226 Mall,Mall,2024-11-28,3267,101,35
+S0281,C450,City_450,Urban Threads City_450 Standalone,Standalone,2022-04-29,1511,75,20
+S0282,C232,City_232,Urban Threads City_232 Mall,Mall,2020-09-24,1126,85,6
+S0283,C228,City_228,Urban Threads City_228 High Street,High Street,2021-06-11,1944,63,11
+S0284,C261,City_261,Urban Threads City_261 Mall,Mall,2020-12-12,2653,235,12
+S0285,C358,City_358,Urban Threads City_358 Standalone,Standalone,2024-08-17,2681,200,14
+S0286,C167,City_167,Urban Threads City_167 Standalone,Standalone,2025-05-21,3090,180,28
+S0287,C128,City_128,Urban Threads City_128 Standalone,Standalone,2020-09-11,2943,145,12
+S0288,C185,City_185,Urban Threads City_185 High Street,High Street,2024-11-22,2939,96,32
+S0289,C131,City_131,Urban Threads City_131 High Street,High Street,2023-02-21,3832,134,10
+S0290,C332,City_332,Urban Threads City_332 Airport,Airport,2022-11-23,931,211,17
+S0291,C348,City_348,Urban Threads City_348 High Street,High Street,2024-09-10,682,138,39
+S0292,C451,City_451,Urban Threads City_451 Airport,Airport,2024-03-09,2241,137,19
+S0293,C278,City_278,Urban Threads City_278 Airport,Airport,2022-12-14,2140,245,31
+S0294,C185,City_185,Urban Threads City_185 High Street,High Street,2024-08-27,1316,93,27
+S0295,C054,City_054,Urban Threads City_054 Mall,Mall,2024-11-26,3146,130,8
+S0296,C483,City_483,Urban Threads City_483 Mall,Mall,2020-08-17,2270,132,15
+S0297,C288,City_288,Urban Threads City_288 High Street,High Street,2022-11-27,3344,147,39
+S0298,C022,City_022,Urban Threads City_022 High Street,High Street,2022-06-06,2566,182,36
+S0299,C059,City_059,Urban Threads City_059 Mall,Mall,2022-11-29,2446,108,10
+S0300,C259,City_259,Urban Threads City_259 Mall,Mall,2023-07-22,1583,221,20
+S0301,C251,City_251,Urban Threads City_251 High Street,High Street,2024-09-08,2952,44,23
+S0302,C219,City_219,Urban Threads City_219 Standalone,Standalone,2023-10-15,900,174,5
+S0303,C101,City_101,Urban Threads City_101 High Street,High Street,2023-06-14,2253,222,38
+S0304,C436,City_436,Urban Threads City_436 Standalone,Standalone,2023-09-05,3656,60,37
+S0305,C267,City_267,Urban Threads City_267 Airport,Airport,2023-03-23,3557,126,38
+S0306,C248,City_248,Urban Threads City_248 Mall,Mall,2020-12-09,3360,243,17
+S0307,C257,City_257,Urban Threads City_257 Mall,Mall,2022-09-06,2837,102,13
+S0308,C085,City_085,Urban Threads City_085 Mall,Mall,2025-01-22,788,118,28
+S0309,C086,City_086,Urban Threads City_086 Airport,Airport,2025-05-29,1663,202,20
+S0310,C055,City_055,Urban Threads City_055 Standalone,Standalone,2020-12-27,3159,188,10
+S0311,C280,City_280,Urban Threads City_280 High Street,High Street,2023-04-22,1322,87,27
+S0312,C142,City_142,Urban Threads City_142 Airport,Airport,2022-05-25,2472,154,36
+S0313,C075,City_075,Urban Threads City_075 Standalone,Standalone,2022-09-01,3774,160,29
+S0314,C194,City_194,Urban Threads City_194 Airport,Airport,2020-09-09,1974,201,29
+S0315,C136,City_136,Urban Threads City_136 Airport,Airport,2023-11-15,2653,122,27
+S0316,C183,City_183,Urban Threads City_183 Standalone,Standalone,2022-08-12,1368,158,12
+S0317,C021,City_021,Urban Threads City_021 Mall,Mall,2024-09-22,1393,163,18
+S0318,C427,City_427,Urban Threads City_427 Standalone,Standalone,2021-12-07,1541,73,31
+S0319,C248,City_248,Urban Threads City_248 Mall,Mall,2023-09-13,889,152,39
+S0320,C077,City_077,Urban Threads City_077 Standalone,Standalone,2023-05-04,1762,232,31
+S0321,C026,City_026,Urban Threads City_026 Mall,Mall,2021-02-24,1686,194,35
+S0322,C452,City_452,Urban Threads City_452 High Street,High Street,2024-10-08,1575,236,16
+S0323,C134,City_134,Urban Threads City_134 Standalone,Standalone,2023-10-03,2434,241,26
+S0324,C308,City_308,Urban Threads City_308 Standalone,Standalone,2020-10-04,1029,187,11
+S0325,C331,City_331,Urban Threads City_331 Mall,Mall,2021-06-08,1371,49,40
+S0326,C121,City_121,Urban Threads City_121 Mall,Mall,2024-06-11,694,208,10
+S0327,C286,City_286,Urban Threads City_286 Standalone,Standalone,2022-11-13,745,59,4
+S0328,C122,City_122,Urban Threads City_122 High Street,High Street,2021-05-29,2012,74,32
+S0329,C224,City_224,Urban Threads City_224 High Street,High Street,2023-04-15,3369,243,8
+S0330,C320,City_320,Urban Threads City_320 Mall,Mall,2021-05-02,797,40,39
+S0331,C460,City_460,Urban Threads City_460 Airport,Airport,2023-08-18,3688,112,40
+S0332,C332,City_332,Urban Threads City_332 Mall,Mall,2023-09-08,1763,225,25
+S0333,C498,City_498,Urban Threads City_498 Standalone,Standalone,2020-08-21,2768,211,35
+S0334,C416,City_416,Urban Threads City_416 High Street,High Street,2021-01-14,1681,212,34
+S0335,C130,City_130,Urban Threads City_130 Mall,Mall,2020-12-01,3538,46,38
+S0336,C395,City_395,Urban Threads City_395 Standalone,Standalone,2022-05-18,1771,161,7
+S0337,C093,City_093,Urban Threads City_093 High Street,High Street,2021-06-14,3278,245,4
+S0338,C427,City_427,Urban Threads City_427 Standalone,Standalone,2024-12-16,2769,137,11
+S0339,C371,City_371,Urban Threads City_371 Airport,Airport,2024-04-18,2736,96,12
+S0340,C117,City_117,Urban Threads City_117 Standalone,Standalone,2022-11-20,918,85,40
+S0341,C019,City_019,Urban Threads City_019 Airport,Airport,2025-04-29,2131,179,34
+S0342,C460,City_460,Urban Threads City_460 Airport,Airport,2021-06-05,1657,188,32
+S0343,C492,City_492,Urban Threads City_492 Airport,Airport,2022-02-07,563,175,40
+S0344,C293,City_293,Urban Threads City_293 Standalone,Standalone,2024-10-03,596,222,8
+S0345,C423,City_423,Urban Threads City_423 High Street,High Street,2022-08-30,3925,149,19
+S0346,C051,City_051,Urban Threads City_051 Standalone,Standalone,2023-02-01,3839,99,7
+S0347,C252,City_252,Urban Threads City_252 High Street,High Street,2024-03-01,2413,244,20
+S0348,C448,City_448,Urban Threads City_448 Airport,Airport,2022-11-22,1651,241,33
+S0349,C121,City_121,Urban Threads City_121 Airport,Airport,2025-04-13,1368,172,26
+S0350,C080,City_080,Urban Threads City_080 Standalone,Standalone,2020-12-01,3109,186,29
+S0351,C072,City_072,Urban Threads City_072 High Street,High Street,2024-04-19,3442,114,16
+S0352,C437,City_437,Urban Threads City_437 Mall,Mall,2022-07-03,2944,45,32
+S0353,C409,City_409,Urban Threads City_409 Standalone,Standalone,2025-03-15,1221,194,7
+S0354,C482,City_482,Urban Threads City_482 Mall,Mall,2021-04-30,1012,241,19
+S0355,C323,City_323,Urban Threads City_323 Airport,Airport,2023-09-17,1607,244,21
+S0356,C326,City_326,Urban Threads City_326 Airport,Airport,2021-06-28,1224,221,24
+S0357,C202,City_202,Urban Threads City_202 Mall,Mall,2024-07-16,908,79,32
+S0358,C284,City_284,Urban Threads City_284 High Street,High Street,2022-07-25,513,148,30
+S0359,C467,City_467,Urban Threads City_467 Standalone,Standalone,2021-06-10,3846,114,13
+S0360,C384,City_384,Urban Threads City_384 Mall,Mall,2025-06-16,735,134,15
+S0361,C052,City_052,Urban Threads City_052 Standalone,Standalone,2023-03-02,1353,169,33
+S0362,C190,City_190,Urban Threads City_190 Mall,Mall,2023-02-05,1775,59,31
+S0363,C464,City_464,Urban Threads City_464 High Street,High Street,2022-07-31,1976,246,14
+S0364,C457,City_457,Urban Threads City_457 Mall,Mall,2023-05-15,2573,215,29
+S0365,C006,City_006,Urban Threads City_006 Mall,Mall,2025-02-14,1422,154,32
+S0366,C136,City_136,Urban Threads City_136 Mall,Mall,2023-10-15,3414,92,24
+S0367,C046,City_046,Urban Threads City_046 Standalone,Standalone,2023-08-18,3719,180,32
+S0368,C156,City_156,Urban Threads City_156 High Street,High Street,2024-06-09,2095,107,19
+S0369,C089,City_089,Urban Threads City_089 Airport,Airport,2024-10-12,1949,47,40
+S0370,C097,City_097,Urban Threads City_097 Standalone,Standalone,2024-06-04,3135,192,39
+S0371,C455,City_455,Urban Threads City_455 High Street,High Street,2021-05-05,1606,175,23
+S0372,C398,City_398,Urban Threads City_398 Mall,Mall,2020-10-03,1921,127,15
+S0373,C384,City_384,Urban Threads City_384 Airport,Airport,2021-06-10,906,237,14
+S0374,C144,City_144,Urban Threads City_144 High Street,High Street,2023-07-04,701,232,36
+S0375,C100,City_100,Urban Threads City_100 Standalone,Standalone,2025-01-28,1700,68,21
+S0376,C471,City_471,Urban Threads City_471 Mall,Mall,2023-05-28,3060,120,18
+S0377,C239,City_239,Urban Threads City_239 Mall,Mall,2025-03-26,1758,248,11
+S0378,C009,City_009,Urban Threads City_009 Mall,Mall,2024-03-27,2531,171,34
+S0379,C079,City_079,Urban Threads City_079 High Street,High Street,2022-09-17,1599,152,20
+S0380,C111,City_111,Urban Threads City_111 Mall,Mall,2020-08-08,1211,61,14
+S0381,C449,City_449,Urban Threads City_449 Mall,Mall,2023-08-11,2492,124,26
+S0382,C389,City_389,Urban Threads City_389 Mall,Mall,2025-04-16,2207,99,20
+S0383,C101,City_101,Urban Threads City_101 Airport,Airport,2022-01-25,591,91,4
+S0384,C209,City_209,Urban Threads City_209 Standalone,Standalone,2024-04-17,3196,73,11
+S0385,C197,City_197,Urban Threads City_197 High Street,High Street,2025-05-21,2093,105,26
+S0386,C405,City_405,Urban Threads City_405 High Street,High Street,2022-04-16,3797,238,17
+S0387,C035,City_035,Urban Threads City_035 Standalone,Standalone,2022-09-17,2767,67,4
+S0388,C263,City_263,Urban Threads City_263 Airport,Airport,2025-07-05,1923,181,27
+S0389,C189,City_189,Urban Threads City_189 High Street,High Street,2021-04-10,1464,235,23
+S0390,C179,City_179,Urban Threads City_179 High Street,High Street,2021-10-23,3268,202,26
+S0391,C348,City_348,Urban Threads City_348 High Street,High Street,2021-09-10,1466,52,29
+S0392,C122,City_122,Urban Threads City_122 Mall,Mall,2022-10-31,3257,109,39
+S0393,C003,City_003,Urban Threads City_003 Airport,Airport,2024-11-03,2525,140,18
+S0394,C078,City_078,Urban Threads City_078 High Street,High Street,2025-02-01,2927,155,11
+S0395,C418,City_418,Urban Threads City_418 Mall,Mall,2024-12-31,1602,121,25
+S0396,C349,City_349,Urban Threads City_349 Standalone,Standalone,2022-01-26,3676,49,35
+S0397,C041,City_041,Urban Threads City_041 Mall,Mall,2024-08-19,1116,60,7
+S0398,C215,City_215,Urban Threads City_215 Standalone,Standalone,2023-04-21,3640,155,24
+S0399,C360,City_360,Urban Threads City_360 Mall,Mall,2021-10-27,2931,146,27
+S0400,C322,City_322,Urban Threads City_322 Standalone,Standalone,2024-01-05,3988,77,4
+S0401,C019,City_019,Urban Threads City_019 High Street,High Street,2021-02-25,2427,178,22
+S0402,C181,City_181,Urban Threads City_181 Standalone,Standalone,2024-01-17,2109,100,30
+S0403,C463,City_463,Urban Threads City_463 Mall,Mall,2025-04-08,3902,132,5
+S0404,C086,City_086,Urban Threads City_086 High Street,High Street,2023-10-20,2543,62,12
+S0405,C159,City_159,Urban Threads City_159 Standalone,Standalone,2024-08-20,3339,67,5
+S0406,C332,City_332,Urban Threads City_332 High Street,High Street,2022-05-18,3481,43,8
+S0407,C029,City_029,Urban Threads City_029 Standalone,Standalone,2025-05-24,2133,95,29
+S0408,C141,City_141,Urban Threads City_141 High Street,High Street,2024-07-05,1007,245,21
+S0409,C161,City_161,Urban Threads City_161 Mall,Mall,2024-08-16,1654,69,35
+S0410,C473,City_473,Urban Threads City_473 Mall,Mall,2024-02-13,2636,234,13
+S0411,C003,City_003,Urban Threads City_003 Mall,Mall,2025-02-13,3024,56,29
+S0412,C252,City_252,Urban Threads City_252 Standalone,Standalone,2021-04-03,3172,112,16
+S0413,C479,City_479,Urban Threads City_479 Airport,Airport,2022-04-09,2905,127,13
+S0414,C158,City_158,Urban Threads City_158 High Street,High Street,2021-06-03,2020,121,15
+S0415,C412,City_412,Urban Threads City_412 High Street,High Street,2024-04-02,3625,246,12
+S0416,C200,City_200,Urban Threads City_200 Airport,Airport,2021-04-18,1075,131,8
+S0417,C327,City_327,Urban Threads City_327 Standalone,Standalone,2025-05-27,3504,232,20
+S0418,C212,City_212,Urban Threads City_212 Airport,Airport,2025-05-19,2086,104,15
+S0419,C268,City_268,Urban Threads City_268 High Street,High Street,2025-02-21,2132,130,17
+S0420,C241,City_241,Urban Threads City_241 Standalone,Standalone,2021-12-18,1030,185,27
+S0421,C427,City_427,Urban Threads City_427 High Street,High Street,2023-10-02,1745,238,15
+S0422,C239,City_239,Urban Threads City_239 High Street,High Street,2021-03-24,1729,242,29
+S0423,C238,City_238,Urban Threads City_238 Standalone,Standalone,2022-10-19,1664,76,32
+S0424,C432,City_432,Urban Threads City_432 Standalone,Standalone,2023-04-24,1198,48,8
+S0425,C052,City_052,Urban Threads City_052 Standalone,Standalone,2023-12-21,2786,249,15
+S0426,C133,City_133,Urban Threads City_133 Standalone,Standalone,2021-12-24,3622,178,33
+S0427,C161,City_161,Urban Threads City_161 Mall,Mall,2024-04-19,3426,230,34
+S0428,C225,City_225,Urban Threads City_225 High Street,High Street,2020-09-18,736,239,32
+S0429,C318,City_318,Urban Threads City_318 Standalone,Standalone,2021-10-10,3252,120,28
+S0430,C400,City_400,Urban Threads City_400 Mall,Mall,2022-04-08,2106,224,16
+S0431,C451,City_451,Urban Threads City_451 Airport,Airport,2024-12-26,1971,58,13
+S0432,C142,City_142,Urban Threads City_142 High Street,High Street,2022-01-03,939,172,7
+S0433,C465,City_465,Urban Threads City_465 Airport,Airport,2021-03-19,1673,94,25
+S0434,C346,City_346,Urban Threads City_346 Standalone,Standalone,2023-07-03,1824,127,26
+S0435,C318,City_318,Urban Threads City_318 Airport,Airport,2024-09-09,2049,159,20
+S0436,C457,City_457,Urban Threads City_457 Airport,Airport,2021-10-21,2510,99,35
+S0437,C125,City_125,Urban Threads City_125 Airport,Airport,2022-03-31,984,136,23
+S0438,C062,City_062,Urban Threads City_062 Mall,Mall,2022-03-12,683,49,7
+S0439,C491,City_491,Urban Threads City_491 Airport,Airport,2023-10-31,1962,193,34
+S0440,C135,City_135,Urban Threads City_135 High Street,High Street,2022-11-22,2704,200,14
+S0441,C354,City_354,Urban Threads City_354 Airport,Airport,2020-10-11,518,222,16
+S0442,C084,City_084,Urban Threads City_084 High Street,High Street,2023-07-14,2745,226,32
+S0443,C450,City_450,Urban Threads City_450 High Street,High Street,2021-09-08,2362,242,20
+S0444,C160,City_160,Urban Threads City_160 High Street,High Street,2021-06-02,2365,249,28
+S0445,C145,City_145,Urban Threads City_145 Airport,Airport,2023-02-01,3999,77,17
+S0446,C122,City_122,Urban Threads City_122 Standalone,Standalone,2024-02-08,1430,238,26
+S0447,C296,City_296,Urban Threads City_296 Airport,Airport,2021-07-29,1122,76,25
+S0448,C316,City_316,Urban Threads City_316 Standalone,Standalone,2022-07-28,2348,213,40
+S0449,C044,City_044,Urban Threads City_044 High Street,High Street,2023-05-06,1770,182,20
+S0450,C046,City_046,Urban Threads City_046 Standalone,Standalone,2021-12-12,3329,162,17
+S0451,C251,City_251,Urban Threads City_251 High Street,High Street,2021-05-13,2614,40,23
+S0452,C487,City_487,Urban Threads City_487 Mall,Mall,2023-11-10,3901,59,38
+S0453,C449,City_449,Urban Threads City_449 Mall,Mall,2024-07-22,3302,195,6
+S0454,C320,City_320,Urban Threads City_320 High Street,High Street,2020-08-17,858,208,15
+S0455,C319,City_319,Urban Threads City_319 Standalone,Standalone,2023-05-21,639,138,40
+S0456,C481,City_481,Urban Threads City_481 Airport,Airport,2021-09-19,3478,60,38
+S0457,C181,City_181,Urban Threads City_181 Airport,Airport,2024-06-07,1234,238,32
+S0458,C066,City_066,Urban Threads City_066 Airport,Airport,2023-02-13,3738,98,35
+S0459,C032,City_032,Urban Threads City_032 Standalone,Standalone,2021-04-01,2193,247,20
+S0460,C183,City_183,Urban Threads City_183 Standalone,Standalone,2021-08-24,3503,62,24
+S0461,C353,City_353,Urban Threads City_353 Mall,Mall,2022-11-26,2745,249,16
+S0462,C488,City_488,Urban Threads City_488 Mall,Mall,2023-09-01,2526,63,14
+S0463,C225,City_225,Urban Threads City_225 Mall,Mall,2024-10-13,907,184,24
+S0464,C437,City_437,Urban Threads City_437 Mall,Mall,2025-01-26,544,152,21
+S0465,C131,City_131,Urban Threads City_131 Airport,Airport,2020-11-14,2124,70,6
+S0466,C272,City_272,Urban Threads City_272 Mall,Mall,2021-12-07,1879,80,13
+S0467,C429,City_429,Urban Threads City_429 Mall,Mall,2020-11-10,1757,233,16
+S0468,C110,City_110,Urban Threads City_110 Standalone,Standalone,2022-12-14,2486,235,27
+S0469,C204,City_204,Urban Threads City_204 High Street,High Street,2024-12-19,2067,133,28
+S0470,C157,City_157,Urban Threads City_157 Airport,Airport,2020-10-22,949,79,15
+S0471,C126,City_126,Urban Threads City_126 Mall,Mall,2021-02-16,1326,152,30
+S0472,C196,City_196,Urban Threads City_196 Standalone,Standalone,2025-04-17,3391,202,23
+S0473,C260,City_260,Urban Threads City_260 Airport,Airport,2022-07-08,2423,131,21
+S0474,C023,City_023,Urban Threads City_023 Standalone,Standalone,2022-08-10,2101,203,18
+S0475,C227,City_227,Urban Threads City_227 Mall,Mall,2024-02-18,1334,83,33
+S0476,C384,City_384,Urban Threads City_384 Airport,Airport,2020-08-29,3172,93,21
+S0477,C388,City_388,Urban Threads City_388 Airport,Airport,2021-08-26,1681,171,37
+S0478,C496,City_496,Urban Threads City_496 High Street,High Street,2021-02-01,1012,101,38
+S0479,C247,City_247,Urban Threads City_247 Standalone,Standalone,2022-03-17,1936,64,16
+S0480,C102,City_102,Urban Threads City_102 Standalone,Standalone,2025-05-09,2710,40,21
+S0481,C206,City_206,Urban Threads City_206 High Street,High Street,2022-04-09,2597,44,12
+S0482,C337,City_337,Urban Threads City_337 Mall,Mall,2021-08-15,693,182,10
+S0483,C207,City_207,Urban Threads City_207 Airport,Airport,2022-11-27,2167,239,25
+S0484,C307,City_307,Urban Threads City_307 Airport,Airport,2023-10-17,3368,52,32
+S0485,C081,City_081,Urban Threads City_081 Standalone,Standalone,2024-06-07,3094,187,39
+S0486,C258,City_258,Urban Threads City_258 Mall,Mall,2022-04-28,1650,94,40
+S0487,C060,City_060,Urban Threads City_060 Airport,Airport,2023-09-20,3633,201,21
+S0488,C246,City_246,Urban Threads City_246 High Street,High Street,2022-08-25,953,86,27
+S0489,C238,City_238,Urban Threads City_238 Mall,Mall,2020-12-23,2322,42,33
+S0490,C054,City_054,Urban Threads City_054 Airport,Airport,2025-06-21,3778,83,29
+S0491,C045,City_045,Urban Threads City_045 Mall,Mall,2021-02-16,2023,81,22
+S0492,C083,City_083,Urban Threads City_083 Airport,Airport,2023-12-17,3273,183,11
+S0493,C192,City_192,Urban Threads City_192 Standalone,Standalone,2023-04-29,3684,46,30
+S0494,C059,City_059,Urban Threads City_059 Airport,Airport,2022-06-15,3467,159,25
+S0495,C429,City_429,Urban Threads City_429 High Street,High Street,2021-07-25,2272,235,40
+S0496,C278,City_278,Urban Threads City_278 Standalone,Standalone,2021-01-29,830,159,17
+S0497,C429,City_429,Urban Threads City_429 Standalone,Standalone,2022-01-26,1376,74,14
+S0498,C111,City_111,Urban Threads City_111 Standalone,Standalone,2023-03-29,511,211,36
+S0499,C296,City_296,Urban Threads City_296 Airport,Airport,2023-08-25,3558,191,9
+S0500,C113,City_113,Urban Threads City_113 Mall,Mall,2022-04-11,1385,181,25
+S0501,C439,City_439,Urban Threads City_439 High Street,High Street,2023-02-07,795,186,26
+S0502,C066,City_066,Urban Threads City_066 High Street,High Street,2020-11-30,2434,247,29
+S0503,C230,City_230,Urban Threads City_230 Airport,Airport,2024-06-12,3947,135,35
+S0504,C096,City_096,Urban Threads City_096 Standalone,Standalone,2023-07-03,2911,162,13
+S0505,C258,City_258,Urban Threads City_258 Mall,Mall,2020-09-03,3821,79,9
+S0506,C082,City_082,Urban Threads City_082 Mall,Mall,2021-08-09,1031,100,5
+S0507,C109,City_109,Urban Threads City_109 Airport,Airport,2025-04-29,1722,99,11
+S0508,C173,City_173,Urban Threads City_173 Mall,Mall,2024-08-09,791,234,8
+S0509,C345,City_345,Urban Threads City_345 Standalone,Standalone,2022-08-25,2262,105,21
+S0510,C291,City_291,Urban Threads City_291 High Street,High Street,2021-11-27,1801,213,24
+S0511,C415,City_415,Urban Threads City_415 Mall,Mall,2021-07-17,1820,42,23
+S0512,C481,City_481,Urban Threads City_481 Standalone,Standalone,2020-08-24,2761,246,11
+S0513,C347,City_347,Urban Threads City_347 High Street,High Street,2024-06-01,3157,160,35
+S0514,C192,City_192,Urban Threads City_192 Airport,Airport,2021-08-17,959,246,13
+S0515,C088,City_088,Urban Threads City_088 High Street,High Street,2021-04-20,552,131,36
+S0516,C451,City_451,Urban Threads City_451 High Street,High Street,2024-12-07,2624,54,13
+S0517,C128,City_128,Urban Threads City_128 High Street,High Street,2023-12-12,838,162,18
+S0518,C116,City_116,Urban Threads City_116 Airport,Airport,2022-02-22,3133,44,37
+S0519,C465,City_465,Urban Threads City_465 Standalone,Standalone,2025-06-23,1722,157,28
+S0520,C075,City_075,Urban Threads City_075 Mall,Mall,2024-07-08,3931,131,39
+S0521,C457,City_457,Urban Threads City_457 Airport,Airport,2025-06-11,3713,54,16
+S0522,C093,City_093,Urban Threads City_093 High Street,High Street,2023-02-23,1165,81,28
+S0523,C046,City_046,Urban Threads City_046 Mall,Mall,2023-10-15,2501,188,12
+S0524,C133,City_133,Urban Threads City_133 Mall,Mall,2025-03-15,1621,229,6
+S0525,C364,City_364,Urban Threads City_364 Airport,Airport,2022-07-03,1712,162,25
+S0526,C100,City_100,Urban Threads City_100 Standalone,Standalone,2025-07-03,3596,126,14
+S0527,C416,City_416,Urban Threads City_416 High Street,High Street,2021-05-20,2702,215,22
+S0528,C145,City_145,Urban Threads City_145 High Street,High Street,2022-12-12,1139,118,22
+S0529,C492,City_492,Urban Threads City_492 Mall,Mall,2024-03-21,3926,101,30
+S0530,C075,City_075,Urban Threads City_075 Mall,Mall,2025-02-16,3030,159,23
+S0531,C145,City_145,Urban Threads City_145 Airport,Airport,2024-08-22,1397,237,17
+S0532,C120,City_120,Urban Threads City_120 Standalone,Standalone,2021-10-07,2799,224,33
+S0533,C049,City_049,Urban Threads City_049 High Street,High Street,2024-05-28,3253,161,16
+S0534,C340,City_340,Urban Threads City_340 High Street,High Street,2022-12-26,3630,206,29
+S0535,C408,City_408,Urban Threads City_408 High Street,High Street,2025-01-21,1918,64,14
+S0536,C144,City_144,Urban Threads City_144 Mall,Mall,2023-07-22,2803,86,40
+S0537,C467,City_467,Urban Threads City_467 Standalone,Standalone,2023-07-04,2374,102,14
+S0538,C018,City_018,Urban Threads City_018 Standalone,Standalone,2025-06-08,3064,118,8
+S0539,C073,City_073,Urban Threads City_073 Airport,Airport,2020-12-07,2447,52,30
+S0540,C441,City_441,Urban Threads City_441 High Street,High Street,2023-05-02,3259,214,10
+S0541,C484,City_484,Urban Threads City_484 High Street,High Street,2023-04-12,3849,90,26
+S0542,C347,City_347,Urban Threads City_347 High Street,High Street,2022-05-26,1439,114,29
+S0543,C308,City_308,Urban Threads City_308 Mall,Mall,2024-05-22,2581,62,33
+S0544,C087,City_087,Urban Threads City_087 Standalone,Standalone,2024-09-14,3417,57,16
+S0545,C402,City_402,Urban Threads City_402 High Street,High Street,2024-05-13,2796,55,23
+S0546,C170,City_170,Urban Threads City_170 Airport,Airport,2024-09-13,1980,45,29
+S0547,C030,City_030,Urban Threads City_030 Standalone,Standalone,2020-12-23,2195,215,31
+S0548,C463,City_463,Urban Threads City_463 Mall,Mall,2024-08-14,2842,151,34
+S0549,C327,City_327,Urban Threads City_327 Mall,Mall,2023-12-27,2604,216,24
+S0550,C400,City_400,Urban Threads City_400 Mall,Mall,2022-12-18,2501,186,35
+S0551,C267,City_267,Urban Threads City_267 Airport,Airport,2020-11-01,3034,248,24
+S0552,C014,City_014,Urban Threads City_014 Airport,Airport,2024-06-18,2584,190,21
+S0553,C283,City_283,Urban Threads City_283 Standalone,Standalone,2024-04-20,3970,222,12
+S0554,C131,City_131,Urban Threads City_131 Airport,Airport,2023-02-04,990,140,17
+S0555,C388,City_388,Urban Threads City_388 Standalone,Standalone,2022-12-18,3832,162,8
+S0556,C472,City_472,Urban Threads City_472 Airport,Airport,2020-11-30,785,93,15
+S0557,C332,City_332,Urban Threads City_332 Mall,Mall,2023-10-07,2377,80,29
+S0558,C284,City_284,Urban Threads City_284 High Street,High Street,2020-09-24,3253,193,16
+S0559,C267,City_267,Urban Threads City_267 High Street,High Street,2024-10-12,1066,184,8
+S0560,C210,City_210,Urban Threads City_210 Standalone,Standalone,2024-07-13,3187,183,32
+S0561,C440,City_440,Urban Threads City_440 Airport,Airport,2024-09-18,3212,228,11
+S0562,C275,City_275,Urban Threads City_275 Standalone,Standalone,2024-03-29,2770,63,26
+S0563,C072,City_072,Urban Threads City_072 Mall,Mall,2022-02-22,2040,55,28
+S0564,C275,City_275,Urban Threads City_275 Airport,Airport,2023-08-27,827,44,34
+S0565,C371,City_371,Urban Threads City_371 Standalone,Standalone,2021-08-27,3384,246,35
+S0566,C460,City_460,Urban Threads City_460 Airport,Airport,2021-04-29,2285,216,10
+S0567,C314,City_314,Urban Threads City_314 Mall,Mall,2024-08-20,3604,109,5
+S0568,C354,City_354,Urban Threads City_354 Mall,Mall,2023-08-05,3472,197,18
+S0569,C077,City_077,Urban Threads City_077 Airport,Airport,2022-09-02,2755,190,29
+S0570,C047,City_047,Urban Threads City_047 Airport,Airport,2020-10-18,560,222,20
+S0571,C251,City_251,Urban Threads City_251 Mall,Mall,2023-10-25,2085,238,23
+S0572,C372,City_372,Urban Threads City_372 Mall,Mall,2025-04-14,2919,190,36
+S0573,C101,City_101,Urban Threads City_101 Airport,Airport,2023-11-07,1740,161,27
+S0574,C346,City_346,Urban Threads City_346 Airport,Airport,2022-01-13,3361,119,31
+S0575,C462,City_462,Urban Threads City_462 Mall,Mall,2022-09-03,3724,167,34
+S0576,C237,City_237,Urban Threads City_237 Standalone,Standalone,2022-04-24,1996,66,23
+S0577,C263,City_263,Urban Threads City_263 Mall,Mall,2022-10-08,2668,231,5
+S0578,C091,City_091,Urban Threads City_091 High Street,High Street,2024-03-08,1336,113,14
+S0579,C247,City_247,Urban Threads City_247 High Street,High Street,2021-03-06,3020,50,27
+S0580,C076,City_076,Urban Threads City_076 Airport,Airport,2023-03-03,3468,199,21
+S0581,C203,City_203,Urban Threads City_203 Standalone,Standalone,2025-02-13,2480,201,12
+S0582,C451,City_451,Urban Threads City_451 High Street,High Street,2021-05-28,2609,51,18
+S0583,C187,City_187,Urban Threads City_187 Standalone,Standalone,2023-08-14,3783,171,6
+S0584,C195,City_195,Urban Threads City_195 Mall,Mall,2025-05-25,3854,192,36
+S0585,C208,City_208,Urban Threads City_208 Standalone,Standalone,2024-12-16,712,47,37
+S0586,C376,City_376,Urban Threads City_376 High Street,High Street,2024-11-01,1908,109,18
+S0587,C217,City_217,Urban Threads City_217 Mall,Mall,2023-12-24,1783,246,6
+S0588,C279,City_279,Urban Threads City_279 Standalone,Standalone,2023-10-27,3885,84,12
+S0589,C206,City_206,Urban Threads City_206 High Street,High Street,2021-08-06,2099,245,15
+S0590,C112,City_112,Urban Threads City_112 Standalone,Standalone,2025-04-26,3987,173,6
+S0591,C450,City_450,Urban Threads City_450 Mall,Mall,2021-09-18,2847,150,11
+S0592,C173,City_173,Urban Threads City_173 Airport,Airport,2023-07-04,3986,52,26
+S0593,C168,City_168,Urban Threads City_168 Airport,Airport,2024-10-01,520,233,22
+S0594,C189,City_189,Urban Threads City_189 Mall,Mall,2021-06-15,3956,202,38
+S0595,C175,City_175,Urban Threads City_175 Airport,Airport,2023-04-17,2472,92,25
+S0596,C494,City_494,Urban Threads City_494 Airport,Airport,2021-09-02,3382,90,27
+S0597,C353,City_353,Urban Threads City_353 Mall,Mall,2024-12-09,3558,86,29
+S0598,C376,City_376,Urban Threads City_376 Mall,Mall,2020-10-15,3774,72,4
+S0599,C473,City_473,Urban Threads City_473 Mall,Mall,2024-04-07,3093,233,19
+S0600,C490,City_490,Urban Threads City_490 High Street,High Street,2023-04-23,1250,106,7
